@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Redirect old product pages to the new Gallery section
+RewriteRule ^products/kimono\.html$ /index.html#gallery [R=301,L,NE]
+RewriteRule ^products/kimono2\.html$ /index.html#gallery [R=301,L,NE]
+RewriteRule ^products/kimono3\.html$ /index.html#gallery [R=301,L,NE]
+RewriteRule ^products/hakama\.html$ /index.html#gallery [R=301,L,NE]
+
+# Redirect old plan page to the Plans section
+RewriteRule ^products/plan\.html$ /index.html#plans [R=301,L,NE]
+
+# Redirect old studio anchor to Access section (if possible via server, though anchors are client-side, this handles the base URL)
+# Note: Anchors are not sent to the server, so we can only redirect the page itself if it was a separate file. 
+# If /index.html#studio was just a link, no server redirect is needed for the same page, but if they had a logic to handle it, we leave it.
+# The main concern is separate HTML files.
+
+# Force HTTPS (Optional but recommended)
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>

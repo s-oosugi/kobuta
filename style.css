@@ -170,7 +170,23 @@ h3 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.9;
+  /* Subtle zoom animation to simulate video */
+  animation: subtleZoom 15s infinite alternate ease-in-out;
+  transform-origin: center center;
+}
+
+@keyframes subtleZoom {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+.hero-overlay {
+  position: absolute;
 }
 
 /* ================================================
@@ -440,7 +456,7 @@ h3 {
    ================================================ */
 .parallax-divider {
   height: 400px;
-  background-image: url('assets/hero.jpg');
+  background-image: url('assets/hero_couple.png');
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
