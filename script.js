@@ -113,3 +113,20 @@ window.addEventListener('load', () => {
     document.body.style.opacity = '1';
   }, 100);
 });
+
+// ================================================
+// Hero Slider
+// ================================================
+document.addEventListener('DOMContentLoaded', () => {
+  const slides = document.querySelectorAll('.hero-slider .slide');
+  if (slides.length > 0) {
+    let currentSlide = 0;
+    const slideInterval = 5000; // 5 seconds
+
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }, slideInterval);
+  }
+});
