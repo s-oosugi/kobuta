@@ -1,0 +1,30 @@
+@charset "UTF-8";
+
+.cssskin-_block_billboard_vertical .column:first-child + * {
+  width: 76%;
+  float: right;
+  min-height: 100px;
+}
+
+.cssskin-_block_billboard_vertical .c-title {
+  -webkit-writing-mode: vertical-rl;
+  -ms-writing-mode: tb-rl;
+  writing-mode: vertical-rl;
+}
+
+.cssskin-_block_billboard_vertical .column:first-child {
+  height: 240px;
+}
+
+@media only screen and (max-width: 641px) {
+.cssskin-_block_billboard_vertical .c-title {
+  -webkit-writing-mode: horizontal-tb;
+  -ms-writing-mode: lr-tb;
+  writing-mode: horizontal-tb;
+}
+
+.cssskin-_block_billboard_vertical .column:first-child {
+  height: auto;
+}
+
+}
