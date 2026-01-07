@@ -32,6 +32,10 @@ python3 -m http.server 8000
 - sitemap.xml/robots.txt
 - 最適化されたalt属性
 
+## 📊 Vercel Speed Insights
+
+このプロジェクトは Vercel Speed Insights を使用してパフォーマンスを監視しています。Speed Insights の設定と使用方法については、[SPEED_INSIGHTS.md](./SPEED_INSIGHTS.md) をご参照ください。
+
 ## 📝 ライセンス
 
 © 2024 こぶたしゃしんかん
